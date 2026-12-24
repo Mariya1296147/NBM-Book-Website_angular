@@ -1,1 +1,94 @@
 /* You can add global styles to this file, and also import other style files */
+
+/* You can add global styles to this file, and also import other style files */
+
+/* LIGHT THEME */
+:root,
+:root[data-theme='light'] {
+  --bg-color: #f8f5ef;
+  --surface-color: #ffffff;
+  --card-color: #ffffff;
+  --text-color: #2b2118;
+  --secondary-text: #756b60;
+  --border-color: #e5d9c9;
+  --primary-color: #26352b;
+  --accent-color: #c58b4b;
+  --navbar-color: #26352b;
+  --shadow-color: rgba(0, 0, 0, 0.08);
+}
+
+/* DARK THEME */
+:root[data-theme='dark'] {
+  --bg-color: #171b18;
+  --surface-color: #202722;
+  --card-color: #252e28;
+  --text-color: #f3eadc;
+  --secondary-text: #c2b6a5;
+  --border-color: #414a42;
+  --primary-color: #111713;
+  --accent-color: #e0ad69;
+  --navbar-color: #111713;
+  --shadow-color: rgba(0, 0, 0, 0.3);
+}
+
+/* GLOBAL STYLES */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg-color);
+  color: var(--text-color);
+  font-family: Arial, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body,
+section,
+main,
+article,
+.card,
+.container {
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+/* COMMON ELEMENTS */
+input,
+textarea,
+select {
+  background: var(--surface-color);
+  color: var(--text-color);
+  border-color: var(--border-color);
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: var(--secondary-text);
+}
+
+a {
+  transition: color 0.3s ease;
+}
+
+/* DARK MODE NAVBAR */
+:root[data-theme='dark'] .navbar {
+  background: var(--navbar-color);
+}
+
+/* DARK MODE COMMON CARDS */
+:root[data-theme='dark'] .card {
+  background: var(--card-color);
+  color: var(--text-color);
+  border-color: var(--border-color);
+  box-shadow: 0 4px 15px var(--shadow-color);
+}

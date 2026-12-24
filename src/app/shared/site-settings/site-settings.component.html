@@ -1,0 +1,35 @@
+<div class="site-settings">
+
+  <!-- Language Button -->
+  <button
+    type="button"
+    class="setting-btn language-btn"
+    (click)="changeLanguage()"
+    [attr.aria-label]="languageService.currentLanguage() === 'en' ? 'Switch to Bangla' : 'Switch to English'"
+  >
+    <span class="setting-icon">🌐</span>
+
+    @if (languageService.currentLanguage() === 'en') {
+      <span>EN</span>
+    } @else {
+      <span>বাংলা</span>
+    }
+  </button>
+
+  <!-- Theme Button -->
+  <button
+    type="button"
+    class="setting-btn theme-btn"
+    (click)="changeTheme()"
+    [attr.aria-label]="themeService.currentTheme() === 'light' ? 'Switch to dark mode' : 'Switch to light mode'"
+  >
+    @if (themeService.currentTheme() === 'light') {
+      <span class="setting-icon">🌙</span>
+      <span>Dark</span>
+    } @else {
+      <span class="setting-icon">☀️</span>
+      <span>Light</span>
+    }
+  </button>
+
+</div>

@@ -1,0 +1,276 @@
+:host {
+  display: block;
+  background: #f7f4ef;
+  color: #2b180d;
+}
+
+.faq-hero {
+  background:
+    linear-gradient(90deg, rgba(35, 19, 10, .96), rgba(43, 24, 13, .82)),
+    url('https://images.unsplash.com/photo-1507842217343-583bb7270b66')
+    center/cover no-repeat;
+  padding: 85px 7%;
+  text-align: center;
+  color: #fff;
+
+  .hero-label {
+    color: #e0b45b;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+  }
+
+  h1 {
+    font-family: Georgia, serif;
+    font-size: clamp(32px, 5vw, 48px);
+    margin: 18px 0;
+  }
+
+  p {
+    color: #e0d5c9;
+    max-width: 580px;
+    margin: 0 auto;
+    line-height: 1.8;
+  }
+}
+
+.faq-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  max-width: 530px;
+  margin: 30px auto 0;
+  background: #fff;
+  padding: 5px 18px;
+  border-radius: 8px;
+
+  span {
+    font-size: 26px;
+    color: #9b6b2f;
+  }
+
+  input {
+    width: 100%;
+    border: none;
+    outline: none;
+    padding: 12px 0;
+    font-size: 14px;
+    color: #2b180d;
+    background: transparent;
+  }
+}
+
+.faq-container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 65px 25px;
+}
+
+.faq-intro {
+  text-align: center;
+  margin-bottom: 40px;
+
+  span {
+    color: #a47638;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+  }
+
+  h2 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    margin: 12px 0;
+  }
+
+  p {
+    color: #827366;
+    font-size: 14px;
+  }
+}
+
+.faq-layout {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.faq-sidebar {
+  background: #fff;
+  padding: 25px;
+  border: 1px solid #eee5d9;
+  border-radius: 12px;
+  position: sticky;
+  top: 20px;
+
+  h3 {
+    font-family: Georgia, serif;
+    font-size: 20px;
+    margin: 0 0 20px;
+  }
+
+  a {
+    display: block;
+    color: #756557;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 13px 12px;
+    border-radius: 6px;
+    margin-bottom: 7px;
+    transition: .3s;
+
+    &:hover,
+    &.active {
+      background: #2b180d;
+      color: #e7bd69;
+    }
+  }
+}
+
+.faq-group {
+  margin-bottom: 32px;
+
+  h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    margin: 0 0 18px;
+    color: #57371e;
+  }
+
+  details {
+    background: #fff;
+    border: 1px solid #eee5d9;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    padding: 18px 20px;
+    transition: .3s;
+
+    &[open] {
+      border-color: #d9b77d;
+      box-shadow: 0 5px 18px rgba(43, 24, 13, .05);
+    }
+  }
+
+  summary {
+    cursor: pointer;
+    list-style: none;
+    position: relative;
+    padding-right: 30px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #382316;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::after {
+      content: '+';
+      position: absolute;
+      right: 0;
+      top: -4px;
+      color: #a47638;
+      font-size: 23px;
+    }
+  }
+
+  details[open] summary::after {
+    content: '−';
+  }
+
+  details p {
+    color: #827366;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 15px 0 0;
+    padding-top: 13px;
+    border-top: 1px solid #f0e9e0;
+  }
+}
+
+.faq-contact {
+  margin-top: 55px;
+  background: #2b180d;
+  color: #fff;
+  border-radius: 14px;
+  padding: 35px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 25px;
+
+  span {
+    color: #e0b45b;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+  }
+
+  h2 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    margin: 12px 0;
+  }
+
+  p {
+    color: #d4c5b5;
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  a {
+    flex-shrink: 0;
+    background: #d9a441;
+    color: #2b180d;
+    text-decoration: none;
+    padding: 14px 24px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: .3s;
+
+    &:hover {
+      background: #f0c66f;
+      transform: translateY(-2px);
+    }
+  }
+}
+
+@media (max-width: 800px) {
+  .faq-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .faq-sidebar {
+    position: static;
+  }
+
+  .faq-contact {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 28px;
+  }
+}
+
+@media (max-width: 500px) {
+  .faq-hero {
+    padding: 60px 5%;
+  }
+
+  .faq-container {
+    padding: 45px 16px;
+  }
+
+  .faq-intro h2 {
+    font-size: 27px;
+  }
+
+  .faq-group details {
+    padding: 15px;
+  }
+
+  .faq-contact h2 {
+    font-size: 23px;
+  }
+}

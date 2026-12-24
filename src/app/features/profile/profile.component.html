@@ -1,0 +1,113 @@
+
+<section class="profile-page">
+
+  <div class="profile-hero">
+    <div class="container">
+      <span class="eyebrow">NBM BOOK MART</span>
+      <h1>My Profile</h1>
+      <p>Manage your personal information and account settings.</p>
+    </div>
+  </div>
+
+  <div class="container profile-container">
+
+    <aside class="profile-sidebar">
+      <div class="profile-avatar">MA</div>
+      <h2>Maruf Ahsan</h2>
+      <p>maruf#gmail.com</p>
+
+      <div class="profile-menu">
+        <a routerLink="/profile" class="active">👤 Personal Information</a>
+        <a routerLink="/orders">📦 My Orders</a>
+        <a routerLink="/wishlist">♡ My Wishlist</a>
+        <a routerLink="/cart">🛒 Shopping Cart</a>
+        <a routerLink="/account">⚙️ Account Settings</a>
+      </div>
+    </aside>
+
+    <div class="profile-content">
+
+      <div class="profile-card">
+        <div class="card-heading">
+          <div>
+            <h2>Personal Information</h2>
+            <p>Update your personal details below.</p>
+          </div>
+          <span class="edit-icon">✎</span>
+        </div>
+
+        <div class="profile-form">
+
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" value="Mariya Islam">
+          </div>
+
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" value="mariya@example.com">
+          </div>
+
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" value="017XXXXXXXX">
+          </div>
+
+          <div class="form-group">
+            <label>Date of Birth</label>
+            <input type="date">
+          </div>
+
+          <div class="form-group full-width">
+            <label>Gender</label>
+            <select>
+              <option value="">Select Gender</option>
+              <option>Female</option>
+              <option>Male</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-group full-width">
+            <label>Address</label>
+            <textarea rows="3" placeholder="Enter your address"></textarea>
+          </div>
+
+          <div class="form-actions full-width">
+            <button type="button" class="save-btn">Save Changes</button>
+            <button type="reset" class="cancel-btn">Cancel</button>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="profile-card security-card">
+        <div class="card-heading">
+          <div>
+            <h2>Account Security</h2>
+            <p>Keep your account safe and secure.</p>
+          </div>
+          <span class="security-icon">🔒</span>
+        </div>
+
+        <div class="security-row">
+          <div>
+            <h3>Password</h3>
+            <p>Last updated: Not available</p>
+          </div>
+          <button type="button" class="outline-btn">Change Password</button>
+        </div>
+
+        <div class="security-row">
+          <div>
+            <h3>Email Verification</h3>
+            <p>Verify your email address for account security.</p>
+          </div>
+          <span class="verification-status">Not Verified</span>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>

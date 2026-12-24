@@ -1,0 +1,78 @@
+
+<nav class="navbar">
+
+  <a routerLink="/home" class="logo" (click)="closeMenu()">
+    <span class="logo-icon">📚</span>
+    <span>NBM Book</span>
+  </a>
+
+  <button class="menu-toggle" (click)="toggleMenu()">
+    ☰
+  </button>
+
+  <div class="nav-links" [class.open]="isMenuOpen">
+
+    <a routerLink="/home" routerLinkActive="active" (click)="closeMenu()">
+      {{ languageService.translate('home') }}
+    </a>
+
+    <a routerLink="/books" routerLinkActive="active" (click)="closeMenu()">
+      {{ languageService.translate('books') }}
+    </a>
+
+    <a routerLink="/categories" routerLinkActive="active" (click)="closeMenu()">
+      {{ languageService.translate('categories') }}
+    </a>
+
+    <a routerLink="/wishlist" routerLinkActive="active" (click)="closeMenu()">
+      {{ languageService.translate('wishlist') }}
+    </a>
+
+    <a routerLink="/cart" routerLinkActive="active" (click)="closeMenu()">
+      {{ languageService.translate('cart') }}
+    </a>
+
+    <a routerLink="/orders" routerLinkActive="active" (click)="closeMenu()">
+      {{ languageService.translate('myOrders') }}
+    </a>
+
+    <a routerLink="/about" routerLinkActive="active" (click)="closeMenu()">
+      {{ languageService.translate('about') }}
+    </a>
+
+    <a routerLink="/contact" routerLinkActive="active" (click)="closeMenu()">
+      {{ languageService.translate('contact') }}
+    </a>
+
+    <a routerLink="/faq" routerLinkActive="active" (click)="closeMenu()">
+      {{ languageService.translate('faq') }}
+    </a>
+
+    <a routerLink="/profile" routerLinkActive="active" (click)="closeMenu()">
+      {{ languageService.translate('myProfile') }}
+    </a>
+
+    <a routerLink="/login" class="login-btn" (click)="closeMenu()">
+      {{ languageService.translate('login') }}
+    </a>
+
+    <!-- Language Button -->
+    <button
+      type="button"
+      class="nav-setting-btn"
+      (click)="changeLanguage()"
+    >
+      🌐 {{ languageService.currentLanguage() === 'en' ? 'বাংলা' : 'English' }}
+    </button>
+
+    <!-- Theme Button -->
+    <button
+      type="button"
+      class="nav-setting-btn"
+      (click)="changeTheme()"
+    >
+      {{ themeService.currentTheme() === 'light' ? '🌙 Dark' : '☀️ Light' }}
+    </button>
+
+  </div>
+</nav>

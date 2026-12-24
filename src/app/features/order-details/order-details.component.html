@@ -1,0 +1,145 @@
+<section class="order-details-page">
+
+  <div class="page-header">
+    <div>
+      <p class="breadcrumb">Home / My Orders / Order Details</p>
+      <h1>Order Details</h1>
+      <p>View your order information and delivery progress.</p>
+    </div>
+
+    <a routerLink="/orders" class="back-btn">← Back to Orders</a>
+  </div>
+
+  <div class="order-top-card">
+    <div>
+      <span class="small-label">ORDER NUMBER</span>
+      <h2>#NBM-2026-001</h2>
+      <p>Placed on December 20, 2026</p>
+    </div>
+
+    <div class="status-badge">Delivered</div>
+  </div>
+
+  <div class="order-layout">
+
+    <div class="main-content">
+
+      <div class="content-card">
+        <h3>Order Items</h3>
+
+        <div class="product-item">
+          <img
+            src="https://covers.openlibrary.org/b/isbn/9780735211292-L.jpg"
+            alt="Atomic Habits"
+          />
+          <div class="product-info">
+            <h4>Atomic Habits</h4>
+            <p>By James Clear</p>
+            <span>Quantity: 2</span>
+          </div>
+          <strong>৳1,100</strong>
+        </div>
+
+        <div class="product-item">
+          <img
+            src="https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg"
+            alt="Clean Code"
+          />
+          <div class="product-info">
+            <h4>Clean Code</h4>
+            <p>By Robert C. Martin</p>
+            <span>Quantity: 1</span>
+          </div>
+          <strong>৳750</strong>
+        </div>
+      </div>
+
+      <div class="content-card">
+        <h3>Delivery Progress</h3>
+
+        <div class="tracking-list">
+          <div class="tracking-step completed">
+            <span class="step-icon">✓</span>
+            <div>
+              <h4>Order Placed</h4>
+              <p>December 20, 2026 · 10:30 AM</p>
+            </div>
+          </div>
+
+          <div class="tracking-step completed">
+            <span class="step-icon">✓</span>
+            <div>
+              <h4>Order Confirmed</h4>
+              <p>December 20, 2026 · 11:15 AM</p>
+            </div>
+          </div>
+
+          <div class="tracking-step completed">
+            <span class="step-icon">✓</span>
+            <div>
+              <h4>Shipped</h4>
+              <p>December 21, 2026 · 09:00 AM</p>
+            </div>
+          </div>
+
+          <div class="tracking-step completed">
+            <span class="step-icon">✓</span>
+            <div>
+              <h4>Delivered</h4>
+              <p>December 22, 2026 · 02:00 PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <aside class="sidebar-content">
+
+      <div class="content-card">
+        <h3>Order Summary</h3>
+
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <strong>৳1,850</strong>
+        </div>
+
+        <div class="summary-row">
+          <span>Delivery Charge</span>
+          <strong>৳80</strong>
+        </div>
+
+        <div class="summary-row total">
+          <span>Total Amount</span>
+          <strong>৳1,930</strong>
+        </div>
+
+        <div class="payment-info">
+          <span>Payment Method</span>
+          <strong>Cash on Delivery</strong>
+        </div>
+
+        <div class="payment-info">
+          <span>Payment Status</span>
+          <strong class="paid">Paid</strong>
+        </div>
+      </div>
+
+      <div class="content-card">
+        <h3>Delivery Address</h3>
+        <h4>Mariya Islam</h4>
+        <p>House 12, Road 5, Middle Badda</p>
+        <p>Dhaka, Bangladesh</p>
+        <p>Phone: +880 1XXXXXXXXX</p>
+      </div>
+
+      <div class="help-card">
+        <h3>Need Help?</h3>
+        <p>Have questions about your order?</p>
+        <a routerLink="/contact">Contact Support →</a>
+      </div>
+
+    </aside>
+
+  </div>
+</section>

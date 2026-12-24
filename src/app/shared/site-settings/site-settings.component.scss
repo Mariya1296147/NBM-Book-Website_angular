@@ -1,0 +1,50 @@
+:host {
+  display: inline-block;
+}
+
+.site-settings {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.setting-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 38px;
+  padding: 8px 13px;
+  border: 1px solid #d9c6a9;
+  border-radius: 7px;
+  background: #f7f4ef;
+  color: #2b180d;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all .25s ease;
+
+  &:hover {
+    background: #2b180d;
+    color: #e0b45b;
+    border-color: #2b180d;
+    transform: translateY(-2px);
+  }
+}
+
+.setting-icon {
+  font-size: 16px;
+  line-height: 1;
+}
+
+@media (max-width: 480px) {
+  .site-settings {
+    gap: 6px;
+  }
+
+  .setting-btn {
+    min-height: 34px;
+    padding: 7px 9px;
+    font-size: 12px;
+  }
+}

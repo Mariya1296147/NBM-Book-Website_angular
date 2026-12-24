@@ -1,0 +1,196 @@
+
+<section class="checkout-page">
+
+  <div class="checkout-hero">
+    <div class="container">
+      <span class="eyebrow">NBM BOOK MART</span>
+      <h1>Complete Your Order</h1>
+      <p>Just a few steps away from your next great read.</p>
+    </div>
+  </div>
+
+  <div class="container checkout-container">
+
+    <div class="checkout-main">
+
+      <div class="checkout-card">
+        <div class="section-heading">
+          <span class="step-number">01</span>
+          <div>
+            <h2>Customer Information</h2>
+            <p>Enter your contact details.</p>
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your full name">
+          </div>
+
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="01XXXXXXXXX">
+          </div>
+
+          <div class="form-group full-width">
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email address">
+          </div>
+        </div>
+      </div>
+
+      <div class="checkout-card">
+        <div class="section-heading">
+          <span class="step-number">02</span>
+          <div>
+            <h2>Delivery Address</h2>
+            <p>Where should we deliver your books?</p>
+          </div>
+        </div>
+
+        <div class="form-grid">
+          <div class="form-group">
+            <label>Division</label>
+            <select>
+              <option value="">Select Division</option>
+              <option>Dhaka</option>
+              <option>Chattogram</option>
+              <option>Rajshahi</option>
+              <option>Khulna</option>
+              <option>Barishal</option>
+              <option>Sylhet</option>
+              <option>Rangpur</option>
+              <option>Mymensingh</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>District</label>
+            <input type="text" placeholder="Enter district">
+          </div>
+
+          <div class="form-group full-width">
+            <label>Full Address</label>
+            <textarea rows="3" placeholder="House, Road, Area, Landmark..."></textarea>
+          </div>
+
+          <div class="form-group full-width">
+            <label>Delivery Note (Optional)</label>
+            <input type="text" placeholder="Any special delivery instructions?">
+          </div>
+        </div>
+      </div>
+
+      <div class="checkout-card">
+        <div class="section-heading">
+          <span class="step-number">03</span>
+          <div>
+            <h2>Payment Method</h2>
+            <p>Choose your preferred payment option.</p>
+          </div>
+        </div>
+
+        <div class="payment-options">
+
+          <label class="payment-option">
+            <input type="radio" name="payment" checked>
+            <span class="payment-icon">💵</span>
+            <span class="payment-info">
+              <strong>Cash on Delivery</strong>
+              <small>Pay when your books arrive.</small>
+            </span>
+          </label>
+
+          <label class="payment-option">
+            <input type="radio" name="payment">
+            <span class="payment-icon">📱</span>
+            <span class="payment-info">
+              <strong>Mobile Banking</strong>
+              <small>bKash / Nagad / Rocket</small>
+            </span>
+          </label>
+
+          <label class="payment-option">
+            <input type="radio" name="payment">
+            <span class="payment-icon">💳</span>
+            <span class="payment-info">
+              <strong>Card Payment</strong>
+              <small>Debit or credit card.</small>
+            </span>
+          </label>
+
+        </div>
+      </div>
+
+    </div>
+
+    <aside class="order-summary">
+      <h2>Order Summary</h2>
+      <p class="summary-subtitle">Review your purchase</p>
+
+      <div class="summary-book">
+        <img src="https://covers.openlibrary.org/b/isbn/9780735211292-M.jpg"
+             alt="Atomic Habits book cover">
+        <div>
+          <h3>Atomic Habits</h3>
+          <p>Quantity: 1</p>
+          <strong>৳550</strong>
+        </div>
+      </div>
+
+      <div class="summary-book">
+        <img src="https://covers.openlibrary.org/b/isbn/9780132350884-M.jpg"
+             alt="Clean Code book cover">
+        <div>
+          <h3>Clean Code</h3>
+          <p>Quantity: 1</p>
+          <strong>৳750</strong>
+        </div>
+      </div>
+
+      <div class="summary-book">
+        <img src="https://covers.openlibrary.org/b/isbn/9780857197689-M.jpg"
+             alt="The Psychology of Money book cover">
+        <div>
+          <h3>The Psychology of Money</h3>
+          <p>Quantity: 1</p>
+          <strong>৳480</strong>
+        </div>
+      </div>
+
+      <div class="summary-divider"></div>
+
+      <div class="price-row">
+        <span>Subtotal</span>
+        <strong>৳1,780</strong>
+      </div>
+
+      <div class="price-row">
+        <span>Delivery Charge</span>
+        <strong>৳80</strong>
+      </div>
+
+      <div class="price-row">
+        <span>Discount</span>
+        <strong>৳0</strong>
+      </div>
+
+      <div class="summary-divider"></div>
+
+      <div class="total-row">
+        <span>Total Amount</span>
+        <strong>৳1,860</strong>
+      </div>
+
+      <button type="button" class="place-order-btn">
+        Place Order <span>→</span>
+      </button>
+
+      <p class="secure-note">🔒 Your information is kept secure.</p>
+
+      <a routerLink="/cart" class="back-cart">← Back to Cart</a>
+    </aside>
+
+  </div>
+</section>
