@@ -1,27 +1,78 @@
-# Bookwave
+# NBM Book – Online Book Store
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 17.3.17.
+**Project Status: WORK IN PROGRESS 🚧**
 
-## Development server
+## About the Project
+NBM Book is an Online Book Store Business Website developed using Angular.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+The goal is to build a modern, user-friendly online bookstore where customers can browse books, explore categories, manage shopping carts, and place orders.
 
-## Code scaffolding
+This project is currently under active development. More features and improvements will be added regularly.
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## Technology Stack
+- Angular 17
+- TypeScript
+- HTML5
+- SCSS
+- Bootstrap
 
-## Build
+## Development Progress
+- Frontend Development: Ongoing
+- User Interface: Ongoing
+- Admin Dashboard: In Development
+- Authentication: In Development
+- Shopping Cart: In Development
+- Order Management: In Development
+- Backend Integration: Pending
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## Planned Features
+- Spring Boot REST API Integration
+- PostgreSQL Database Connection
+- User Authentication and Authorization
+- Book Management
+- Shopping Cart and Checkout
+- Order Management
+- Payment Integration
+- Testing and Bug Fixes
+- Final Deployment
 
-## Running unit tests
+## Getting Started
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+### Development Server
+Run:
 
-## Running end-to-end tests
+```bash
+ng serve
+```
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+Open `http://localhost:4200/` in your browser.
 
-## Further help
+### Build
+Run:
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+```bash
+ng build
+```
+
+Build files will be generated in the `dist/` directory.
+
+### Unit Testing
+Run:
+
+```bash
+ng test
+```
+
+## Project Updates
+This repository will be updated continuously as development progresses.
+
+**More features and updates coming soon!**
+
+---
+
+**Project:** NBM Book  
+**Type:** Online Book Store Business Website  
+**Frontend:** Angular  
+**Backend:** Planned (Spring Boot)  
+
+© NBM Book
